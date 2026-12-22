@@ -63,7 +63,7 @@ async function main() {
 
   const md = `# AI Has Jobs: Daily Fresh AI Roles Feed
 
-Live AI jobs pulled straight from **123 verified employer ATS boards** (Ashby, Greenhouse, and Lever). Every Apply button links directly to the employer's official posting with zero signup wall and zero display ads.
+Live AI jobs pulled straight from **verified employer ATS boards** (Ashby, Greenhouse, and Lever). Every Apply button links directly to the employer's official posting with zero signup wall and zero display ads.
 
 - **Browse & search all roles:** [aihasjobs.com](https://aihasjobs.com)
 - **Remote AI jobs (hybrid filtered out):** [aihasjobs.com/remote-ai-jobs](https://aihasjobs.com/remote-ai-jobs)
