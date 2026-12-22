@@ -51,11 +51,11 @@ async function main() {
   const [insightsAll, freshApplied, freshBusiness, freshInfra, freshRemote, topSalary] =
     await Promise.all([
       callMcpTool('get_hiring_insights', { track: 'all' }),
-      callMcpTool('search_ai_jobs', { track: 'applied-ai', sort: 'freshest', limit: 15 }),
-      callMcpTool('search_ai_jobs', { track: 'business-ai', sort: 'freshest', limit: 15 }),
-      callMcpTool('search_ai_jobs', { track: 'ai-infrastructure', sort: 'freshest', limit: 15 }),
-      callMcpTool('search_ai_jobs', { workMode: 'remote', sort: 'freshest', limit: 15 }),
-      callMcpTool('search_ai_jobs', { salaryOnly: true, sort: 'salary', limit: 15 }),
+      callMcpTool('search_ai_jobs', { track: 'applied-ai', sort: 'freshest', limit: 10 }),
+      callMcpTool('search_ai_jobs', { track: 'business-ai', sort: 'freshest', limit: 10 }),
+      callMcpTool('search_ai_jobs', { track: 'ai-infrastructure', sort: 'freshest', limit: 10 }),
+      callMcpTool('search_ai_jobs', { workMode: 'remote', sort: 'freshest', limit: 10 }),
+      callMcpTool('search_ai_jobs', { salaryOnly: true, sort: 'salary', limit: 10 }),
     ]);
 
   const stats = insightsAll.insights;
