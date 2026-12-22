@@ -1,14 +1,14 @@
-# AI Has Jobs: Daily Fresh AI Roles Feed
+# AI Has Jobs: Daily Fresh Jobs in AI Feed
 
-Live AI jobs pulled straight from **verified employer ATS boards** (Ashby, Greenhouse, and Lever). Every Apply button links directly to the employer's official posting with zero signup wall and zero display ads.
+Live jobs in AI pulled straight from **verified employer ATS boards** (Ashby, Greenhouse, and Lever). Every Apply button links directly to the employer's official posting with zero signup wall and zero display ads.
 
 - **Browse & search all roles:** [aihasjobs.com](https://aihasjobs.com)
-- **Remote AI jobs (hybrid filtered out):** [aihasjobs.com/remote-ai-jobs](https://aihasjobs.com/remote-ai-jobs)
-- **Highest listed AI salaries:** [aihasjobs.com/ai-salaries](https://aihasjobs.com/ai-salaries)
+- **Remote jobs in AI (hybrid filtered out):** [aihasjobs.com/remote-ai-jobs](https://aihasjobs.com/remote-ai-jobs)
+- **Highest listed salaries in AI:** [aihasjobs.com/ai-salaries](https://aihasjobs.com/ai-salaries)
 - **RSS feeds:** [All Jobs](https://aihasjobs.com/rss/all.xml) · [Applied AI](https://aihasjobs.com/rss/applied-ai.xml) · [Business & Governance](https://aihasjobs.com/rss/business-ai.xml) · [AI Infrastructure](https://aihasjobs.com/rss/ai-infrastructure.xml)
 - **Remote MCP server (Claude / Cursor / ChatGPT):** `https://aihasjobs.com/mcp`
 
-_Last auto-updated: 2026-12-22 08:16 UTC_
+_Last auto-updated: 2026-12-22 08:19 UTC_
 
 ---
 
@@ -16,7 +16,7 @@ _Last auto-updated: 2026-12-22 08:16 UTC_
 
 | Metric | Live Count |
 | :--- | :--- |
-| Live AI roles | **3,871** |
+| Live jobs in AI | **3,871** |
 | New in last 7 days | **455** |
 | Verified salary listed | **2,305 (60%)** |
 | Verified remote | **468 (12%)** |
@@ -76,8 +76,8 @@ _Last auto-updated: 2026-12-22 08:16 UTC_
 | [Senior Data Center Engineer - Alpharetta](https://aihasjobs.com/jobs/digitalocean-senior-data-center-engineer-alpharetta-vawpvu) | DigitalOcean | Alpharetta · DigitalOcean Data Center LINATL | Unknown | $106k – $130k/yr | 2026-12-21 |
 
 
-## Fresh Remote AI Roles
-[Browse all Remote AI roles on AIHasJobs.com](https://aihasjobs.com/remote-ai-jobs)
+## Fresh Remote Jobs in AI
+[Browse all remote jobs in AI on AIHasJobs.com](https://aihasjobs.com/remote-ai-jobs)
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -93,7 +93,7 @@ _Last auto-updated: 2026-12-22 08:16 UTC_
 | [Senior Account Executive, US Federal Defense and Intelligence](https://aihasjobs.com/jobs/cohere-senior-account-executive-us-federal-defense-nyk5ru) | Cohere | Washington, DC · United States | Remote | $230k – $430k/yr | 2026-12-19 |
 
 
-## Top Listed AI Salaries
+## Top Listed Salaries in AI
 [Browse all salary-listed roles on AIHasJobs.com](https://aihasjobs.com/ai-salaries)
 
 | Role | Company | Location | Mode | Salary | Posted |

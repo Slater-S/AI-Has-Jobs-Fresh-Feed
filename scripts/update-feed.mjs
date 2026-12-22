@@ -61,13 +61,13 @@ async function main() {
   const stats = insightsAll.insights;
   const updatedUtc = new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
 
-  const md = `# AI Has Jobs: Daily Fresh AI Roles Feed
+  const md = `# AI Has Jobs: Daily Fresh Jobs in AI Feed
 
-Live AI jobs pulled straight from **verified employer ATS boards** (Ashby, Greenhouse, and Lever). Every Apply button links directly to the employer's official posting with zero signup wall and zero display ads.
+Live jobs in AI pulled straight from **verified employer ATS boards** (Ashby, Greenhouse, and Lever). Every Apply button links directly to the employer's official posting with zero signup wall and zero display ads.
 
 - **Browse & search all roles:** [aihasjobs.com](https://aihasjobs.com)
-- **Remote AI jobs (hybrid filtered out):** [aihasjobs.com/remote-ai-jobs](https://aihasjobs.com/remote-ai-jobs)
-- **Highest listed AI salaries:** [aihasjobs.com/ai-salaries](https://aihasjobs.com/ai-salaries)
+- **Remote jobs in AI (hybrid filtered out):** [aihasjobs.com/remote-ai-jobs](https://aihasjobs.com/remote-ai-jobs)
+- **Highest listed salaries in AI:** [aihasjobs.com/ai-salaries](https://aihasjobs.com/ai-salaries)
 - **RSS feeds:** [All Jobs](https://aihasjobs.com/rss/all.xml) · [Applied AI](https://aihasjobs.com/rss/applied-ai.xml) · [Business & Governance](https://aihasjobs.com/rss/business-ai.xml) · [AI Infrastructure](https://aihasjobs.com/rss/ai-infrastructure.xml)
 - **Remote MCP server (Claude / Cursor / ChatGPT):** \`https://aihasjobs.com/mcp\`
 
@@ -79,7 +79,7 @@ _Last auto-updated: ${updatedUtc}_
 
 | Metric | Live Count |
 | :--- | :--- |
-| Live AI roles | **${stats.totalDirect.toLocaleString('en-US')}** |
+| Live jobs in AI | **${stats.totalDirect.toLocaleString('en-US')}** |
 | New in last 7 days | **${stats.fresh7d.toLocaleString('en-US')}** |
 | Verified salary listed | **${stats.salaryListedCount.toLocaleString('en-US')} (${stats.salaryListedPct}%)** |
 | Verified remote | **${stats.remoteCount.toLocaleString('en-US')} (${stats.remotePct}%)** |
@@ -103,12 +103,12 @@ ${renderJobTable(freshBusiness.jobs)}
 
 ${renderJobTable(freshInfra.jobs)}
 
-## Fresh Remote AI Roles
-[Browse all Remote AI roles on AIHasJobs.com](https://aihasjobs.com/remote-ai-jobs)
+## Fresh Remote Jobs in AI
+[Browse all remote jobs in AI on AIHasJobs.com](https://aihasjobs.com/remote-ai-jobs)
 
 ${renderJobTable(freshRemote.jobs)}
 
-## Top Listed AI Salaries
+## Top Listed Salaries in AI
 [Browse all salary-listed roles on AIHasJobs.com](https://aihasjobs.com/ai-salaries)
 
 ${renderJobTable(topSalary.jobs)}
