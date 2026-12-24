@@ -8,7 +8,7 @@ Live jobs in AI pulled straight from **verified employer ATS boards** (Ashby, Gr
 - **RSS feeds:** [All Jobs](https://aihasjobs.com/rss/all.xml) · [Applied AI](https://aihasjobs.com/rss/applied-ai.xml) · [Business & Governance](https://aihasjobs.com/rss/business-ai.xml) · [AI Infrastructure](https://aihasjobs.com/rss/ai-infrastructure.xml)
 - **Remote MCP server (Claude / Cursor / ChatGPT):** `https://aihasjobs.com/mcp`
 
-_Last auto-updated: 2026-12-23 19:37 UTC_
+_Last auto-updated: 2026-12-24 19:33 UTC_
 
 ---
 
@@ -16,12 +16,12 @@ _Last auto-updated: 2026-12-23 19:37 UTC_
 
 | Metric | Live Count |
 | :--- | :--- |
-| Live jobs in AI | **3,818** |
-| New in last 7 days | **400** |
-| Verified salary listed | **2,272 (60%)** |
-| Verified remote | **463 (12%)** |
+| Live jobs in AI | **3,792** |
+| New in last 7 days | **378** |
+| Verified salary listed | **2,261 (60%)** |
+| Verified remote | **451 (12%)** |
 | Hybrid / On-site | **36% hybrid / 16% on-site** |
-| Open 30+ days | **2,132 (56%)** |
+| Open 30+ days | **2,136 (56%)** |
 
 ---
 
@@ -30,16 +30,16 @@ _Last auto-updated: 2026-12-23 19:37 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Legal Operations Engineer](https://aihasjobs.com/jobs/harvey-legal-operations-engineer-lc6fpc) | Harvey | New York, NY · San Francisco, CA | Hybrid | $136k – $187k/yr | 2026-12-23 |
-| [Legal Operations Engineer](https://aihasjobs.com/jobs/harvey-legal-operations-engineer-c378gv) | Harvey | San Francisco, CA · New York, NY | Hybrid | $136k – $187k/yr | 2026-12-23 |
-| [Solutions Architect](https://aihasjobs.com/jobs/databricks-solutions-architect-krb0s7) | Databricks | APAC · Bengaluru, IN | Hybrid | Not listed | 2026-12-23 |
-| [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://aihasjobs.com/jobs/databricks-solutions-architect-pre-sales-manufacturing-ilhaql) | Databricks | Tokyo, JP | Unknown | Not listed | 2026-12-23 |
-| [Machine Learning Engineer, Recommendation Systems](https://aihasjobs.com/jobs/spacex-machine-learning-engineer-recommendation-sys-6hheet) | SpaceX | Palo Alto, CA | Unknown | $140k – $225k/yr | 2026-12-23 |
-| [Machine Learning Engineer, Ads](https://aihasjobs.com/jobs/spacex-machine-learning-engineer-ads-0zbgc7) | SpaceX | Palo Alto, CA | Unknown | $140k – $225k/yr | 2026-12-23 |
-| [Senior Staff Software Engineer, Storage](https://aihasjobs.com/jobs/crusoe-senior-staff-software-engineer-storage-tkq3d8) | Crusoe | Sunnyvale, CA · San Francisco, CA | On-site | $245k – $290k/yr | 2026-12-23 |
-| [Onboarding Coordinator](https://aihasjobs.com/jobs/cognition-onboarding-coordinator-6l5ia1) | Cognition | San Francisco, CA | On-site | Not listed | 2026-12-23 |
-| [Member of Technical Staff, Product Security](https://aihasjobs.com/jobs/profound-member-of-technical-staff-product-security-grn4sv) | Profound | New York, NY | On-site | $200k – $250k/yr | 2026-12-23 |
-| [VP of Engineering, Inference](https://aihasjobs.com/jobs/digitalocean-vp-of-engineering-inference-g3jg8n) | DigitalOcean | Seattle, WA · DigitalOcean Seattle Office | Hybrid | $279.2k – $349k/yr | 2026-12-22 |
+| [Senior Software Engineer, Database Reliability](https://aihasjobs.com/jobs/langchain-senior-software-engineer-database-reliabilit-cbr8gv) | LangChain | Europe · New York, NY | Remote | $185k – $250k/yr | 2026-12-24 |
+| [Sr. Forward Deployed Engineer](https://aihasjobs.com/jobs/databricks-sr-forward-deployed-engineer-t4679w) | Databricks | Seoul, KR | Unknown | Not listed | 2026-12-24 |
+| [Solutions Engineer](https://aihasjobs.com/jobs/alphasense-solutions-engineer-1k6bhc) | AlphaSense | APAC · Singapore, SG | Unknown | Not listed | 2026-12-24 |
+| [Renewals Operations Manager](https://aihasjobs.com/jobs/intercom-renewals-operations-manager-1s231w) | Intercom | San Francisco, CA | Unknown | $162k – $207k/yr | 2026-12-24 |
+| [Senior Group Product Manager](https://aihasjobs.com/jobs/harvey-senior-group-product-manager-ippayl) | Harvey | San Francisco, CA | Hybrid | $240k – $325k/yr | 2026-12-23 |
+| [Strategic account executive (West)](https://aihasjobs.com/jobs/writer-strategic-account-executive-west-47vk4z) | Writer | San Francisco, CA + 3 more | Hybrid | $170k – $350k/yr | 2026-12-23 |
+| [Enterprise account executive (West)](https://aihasjobs.com/jobs/writer-enterprise-account-executive-west-9gu3tg) | Writer | San Francisco, CA + 3 more | Hybrid | $140k – $300k/yr | 2026-12-23 |
+| [Emulation Engineer](https://aihasjobs.com/jobs/matx-emulation-engineer-rykd7e) | MatX | Mountain View, CA | Hybrid | $160k – $275k/yr | 2026-12-23 |
+| [Contracts Manager](https://aihasjobs.com/jobs/harvey-contracts-manager-exp6yt) | Harvey | Chicago | Hybrid | $120k – $180k/yr | 2026-12-23 |
+| [Contracts Manager](https://aihasjobs.com/jobs/harvey-contracts-manager-d8ubd0) | Harvey | Dallas, TX | Hybrid | $120k – $180k/yr | 2026-12-23 |
 
 
 ## Fresh Business, Product & Governance AI Roles
@@ -47,16 +47,16 @@ _Last auto-updated: 2026-12-23 19:37 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Senior Cyber Defense Engineer](https://aihasjobs.com/jobs/gong-senior-cyber-defense-engineer-objk8r) | Gong | Tel Aviv, IL · Tel Aviv District, MEA | Unknown | Not listed | 2026-12-23 |
-| [Head of AI Transformation, APAC](https://aihasjobs.com/jobs/openai-head-of-ai-transformation-apac-srbo4z) | OpenAI | Singapore, SG | Hybrid | Not listed | 2026-12-23 |
-| [Solutions Architect (Pre-sales) - Utilities/ Energy](https://aihasjobs.com/jobs/databricks-solutions-architect-pre-sales-utilities-ener-1c6jhk) | Databricks | Tokyo, JP | Unknown | Not listed | 2026-12-23 |
-| [Senior Cybersecurity Counsel](https://aihasjobs.com/jobs/harvey-senior-cybersecurity-counsel-t06vt4) | Harvey | Chicago + 4 more | Hybrid | $210.3k – $281.4k/yr | 2026-12-23 |
-| [Senior Cybersecurity Counsel](https://aihasjobs.com/jobs/harvey-senior-cybersecurity-counsel-x8ujxk) | Harvey | Global + 4 more | Remote | $210.3k – $281.4k/yr | 2026-12-23 |
-| [Senior Cybersecurity Counsel](https://aihasjobs.com/jobs/harvey-senior-cybersecurity-counsel-2xl2m9) | Harvey | Dallas, TX + 4 more | Hybrid | $210.3k – $281.4k/yr | 2026-12-23 |
-| [Product Owner, Client Data & Analytics](https://aihasjobs.com/jobs/turing-product-owner-client-data-analytics-gfr04f) | Turing | New York, NY | Hybrid | Not listed | 2026-12-23 |
-| [Counsel, Data and Privacy](https://aihasjobs.com/jobs/cognition-counsel-data-and-privacy-y9l2m5) | Cognition | San Francisco, CA | On-site | Not listed | 2026-12-23 |
-| [Safeguards Enforcement Analyst, Account Abuse](https://aihasjobs.com/jobs/anthropic-safeguards-enforcement-analyst-account-abuse-986rpo) | Anthropic | Boston, MA + 5 more | Hybrid | $245k – $285k/yr | 2026-12-23 |
-| [Safeguards Enforcement Analyst, Child Safety](https://aihasjobs.com/jobs/anthropic-safeguards-enforcement-analyst-child-safety-ixpie1) | Anthropic | Boston, MA + 5 more | Hybrid | $245k – $285k/yr | 2026-12-23 |
+| [Manager, Delivery Solutions Architects](https://aihasjobs.com/jobs/databricks-manager-delivery-solutions-architects-3ec53a) | Databricks | Tokyo, JP | Hybrid | Not listed | 2026-12-24 |
+| [Global Head of AI Transformation Academy](https://aihasjobs.com/jobs/openai-global-head-of-ai-transformation-academy-47nokn) | OpenAI | San Francisco, CA | Hybrid | $347k – $405k/yr | 2026-12-24 |
+| [Transformation lead manager](https://aihasjobs.com/jobs/writer-transformation-lead-manager-03rs8v) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $200k – $315k/yr | 2026-12-23 |
+| [Senior solutions architect (West)](https://aihasjobs.com/jobs/writer-senior-solutions-architect-west-byk9n2) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $155.2k – $253k/yr | 2026-12-23 |
+| [Senior AI transformation lead (West)](https://aihasjobs.com/jobs/writer-senior-ai-transformation-lead-west-3i0pbi) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $147.2k – $259.6k/yr | 2026-12-23 |
+| [Solutions Architect Greenfield Enterprise France](https://aihasjobs.com/jobs/databricks-solutions-architect-greenfield-enterprise-fr-sfzgk3) | Databricks | Paris, FR | Unknown | Not listed | 2026-12-23 |
+| [Head of Sourcing Enablement & Delivery](https://aihasjobs.com/jobs/openai-head-of-sourcing-enablement-delivery-poezls) | OpenAI | San Francisco, CA | Hybrid | $266k – $385k/yr | 2026-12-23 |
+| [Account Executive, Enterprise](https://aihasjobs.com/jobs/intercom-account-executive-enterprise-t46fxs) | Intercom | Paris, FR · London, GB | Unknown | Not listed | 2026-12-23 |
+| [GTM Engineer, Marketing Systems](https://aihasjobs.com/jobs/notion-gtm-engineer-marketing-systems-ju09je) | Notion | San Francisco, CA · New York, NY | Hybrid | $183k – $225k/yr | 2026-12-23 |
+| [Solutions Engineering Director APAC](https://aihasjobs.com/jobs/onetrust-solutions-engineering-director-apac-98abls) | OneTrust | Melbourne, AU | Hybrid | Not listed | 2026-12-23 |
 
 
 ## Fresh AI Data Centers & Infrastructure Roles
@@ -64,16 +64,16 @@ _Last auto-updated: 2026-12-23 19:37 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Staff Network Engineer, Storage](https://aihasjobs.com/jobs/crusoe-staff-network-engineer-storage-gjzgw3) | Crusoe | Sunnyvale, CA · San Francisco, CA | On-site | $215k – $255k/yr | 2026-12-23 |
-| [Senior Staff Software Engineer, Storage DPU](https://aihasjobs.com/jobs/crusoe-senior-staff-software-engineer-storage-dpu-qpxm6h) | Crusoe | San Francisco, CA | On-site | $245k – $290k/yr | 2026-12-23 |
-| [Member of Technical Staff, Machine Learning Platform](https://aihasjobs.com/jobs/abridge-member-of-technical-staff-machine-learning-p-eppm6l) | Abridge | SF Office | Hybrid | $221k – $260k/yr | 2026-12-23 |
-| [Senior Manager, Supply Planning](https://aihasjobs.com/jobs/crusoe-senior-manager-supply-planning-fekp3u) | Crusoe | Sunnyvale, CA | On-site | $195k – $235k/yr | 2026-12-22 |
-| [Senior Business Systems Engineer - Demand & Supply Planning Systems](https://aihasjobs.com/jobs/coreweave-senior-business-systems-engineer-demand-supp-t8yn5s) | CoreWeave | Sunnyvale, CA | Unknown | $182k – $242k/yr | 2026-12-22 |
-| [Director Platform Diagnostic and Tooling](https://aihasjobs.com/jobs/d-matrix-director-platform-diagnostic-and-tooling-necpj6) | d-Matrix | Santa Clara, IN | Hybrid | $195k – $285k/yr | 2026-12-22 |
-| [Senior People Business Partner](https://aihasjobs.com/jobs/coreweave-senior-people-business-partner-4bj08z) | CoreWeave | New York, NY + 3 more | Unknown | $127k – $168k/yr | 2026-12-22 |
-| [Senior Business Systems Engineer - Logistics, Trade & Warehouse Systems](https://aihasjobs.com/jobs/coreweave-senior-business-systems-engineer-logistics-t-t42rp8) | CoreWeave | Dallas, TX · 5215 N. O'Connor Blvd | Unknown | $164k – $220k/yr | 2026-12-22 |
-| [Senior Sales Partner](https://aihasjobs.com/jobs/fluidstack-senior-sales-partner-u5x2m1) | Fluidstack | Austin, TX + 3 more | On-site | $202k – $297k/yr | 2026-12-22 |
-| [PR Specialist, AI Infrastructure](https://aihasjobs.com/jobs/astera-labs-pr-specialist-ai-infrastructure-r6s9ze) | Astera Labs | San Jose, CA · United States | Unknown | $115k – $140k/yr | 2026-12-22 |
+| [Design Manager, Development Engineering](https://aihasjobs.com/jobs/fluidstack-design-manager-development-engineering-psav58) | Fluidstack | Austin, TX + 4 more | On-site | $169k – $263k/yr | 2026-12-24 |
+| [Warehouse Logistics Specialist](https://aihasjobs.com/jobs/nebius-warehouse-logistics-specialist-4rnos7) | Nebius | New Jersey | Unknown | Not listed | 2026-12-24 |
+| [Fixed Assets](https://aihasjobs.com/jobs/etched-fixed-assets-8f344f) | Etched | San Jose | On-site | $200k – $300k/yr | 2026-12-23 |
+| [Sourcing Manager, Site Readiness](https://aihasjobs.com/jobs/fluidstack-sourcing-manager-site-readiness-47vkw3) | Fluidstack | Austin, TX + 4 more | On-site | $175k – $250k/yr | 2026-12-23 |
+| [Senior Manager, Strategic Finance – Managed AI](https://aihasjobs.com/jobs/crusoe-senior-manager-strategic-finance-managed-ai-d0er9k) | Crusoe | San Francisco, CA | On-site | $195k – $235k/yr | 2026-12-23 |
+| [Senior Manager, Strategic Finance – Managed AI](https://aihasjobs.com/jobs/crusoe-senior-manager-strategic-finance-managed-ai-p0ynxw) | Crusoe | Sunnyvale, CA | On-site | $195k – $235k/yr | 2026-12-23 |
+| [Senior Manager, Strategic Finance – Managed AI](https://aihasjobs.com/jobs/crusoe-senior-manager-strategic-finance-managed-ai-c7r4gr) | Crusoe | Bellevue, WA | On-site | $195k – $235k/yr | 2026-12-23 |
+| [Software Development Engineer](https://aihasjobs.com/jobs/lambda-software-development-engineer-et9m61) | Lambda | Bellevue Office | Hybrid | $179k – $239k/yr | 2026-12-23 |
+| [Technical Program Manager, Warehousing & Logistics](https://aihasjobs.com/jobs/fluidstack-technical-program-manager-warehousing-logist-gjfccj) | Fluidstack | United States | Remote | $160k – $180k/yr | 2026-12-23 |
+| [Sr. Telecommunications Engineer, Data Centers](https://aihasjobs.com/jobs/spacex-sr-telecommunications-engineer-data-centers-21x2yp) | SpaceX | Starbase, TX · Brownsville, TX | Unknown | Not listed | 2026-12-23 |
 
 
 ## Fresh Remote Jobs in AI
@@ -81,16 +81,16 @@ _Last auto-updated: 2026-12-23 19:37 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Senior Cybersecurity Counsel](https://aihasjobs.com/jobs/harvey-senior-cybersecurity-counsel-x8ujxk) | Harvey | Global + 4 more | Remote | $210.3k – $281.4k/yr | 2026-12-23 |
+| [Senior Software Engineer, Database Reliability](https://aihasjobs.com/jobs/langchain-senior-software-engineer-database-reliabilit-cbr8gv) | LangChain | Europe · New York, NY | Remote | $185k – $250k/yr | 2026-12-24 |
+| [Research Staff, Voice AI Foundations](https://aihasjobs.com/jobs/deepgram-research-staff-voice-ai-foundations-c3nokz) | Deepgram | United States + 2 more | Remote | $149k – $338k/yr | 2026-12-23 |
+| [Sr Data Scientist](https://aihasjobs.com/jobs/dataiku-sr-data-scientist-tsyrxs) | Dataiku | United States | Remote | $160k – $200k/yr | 2026-12-23 |
+| [Technical Program Manager, Warehousing & Logistics](https://aihasjobs.com/jobs/fluidstack-technical-program-manager-warehousing-logist-gjfccj) | Fluidstack | United States | Remote | $160k – $180k/yr | 2026-12-23 |
+| [Regional Security Operations Lead](https://aihasjobs.com/jobs/fluidstack-regional-security-operations-lead-rug5vu) | Fluidstack | United States | Remote | $221k – $310k/yr | 2026-12-23 |
+| [Data Operations Engineer](https://aihasjobs.com/jobs/harvey-data-operations-engineer-r2w17q) | Harvey | Global | Remote | $148k – $203k/yr | 2026-12-23 |
+| [Systems Architect - Land](https://aihasjobs.com/jobs/helsing-systems-architect-land-4vnk0r-2) | Helsing | Munich, DE · München, DE | Remote | Not listed | 2026-12-23 |
 | [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-e1tmuh) | Brex | Seattle, WA · New York, NY | Remote | Not listed | 2026-12-22 |
 | [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-50ybxw) | Brex | San Francisco, CA · New York, NY | Remote | Not listed | 2026-12-22 |
 | [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-r2sl7y) | Brex | New York, NY | Remote | Not listed | 2026-12-22 |
-| [Methodology Engineer (Silicon)](https://aihasjobs.com/jobs/matx-methodology-engineer-silicon-zmwdre) | MatX | Global | Remote | $160k – $275k/yr | 2026-12-22 |
-| [AI Research Engineer - Space](https://aihasjobs.com/jobs/helsing-ai-research-engineer-space-idpuqp) | Helsing | Barcelona + 5 more | Remote | Not listed | 2026-12-22 |
-| [Security Engineer, Detection and Response](https://aihasjobs.com/jobs/baseten-security-engineer-detection-and-response-cvng0f) | Baseten | Global | Remote | $200k – $300k/yr | 2026-12-21 |
-| [Security Engineer, Product Security](https://aihasjobs.com/jobs/baseten-security-engineer-product-security-n6olvm) | Baseten | Global | Remote | $200k – $300k/yr | 2026-12-21 |
-| [Security Engineer, Infrastructure Security](https://aihasjobs.com/jobs/baseten-security-engineer-infrastructure-security-8fjo8j) | Baseten | Global | Remote | $200k – $300k/yr | 2026-12-21 |
-| [Deployment Strategist - South Korea](https://aihasjobs.com/jobs/elevenlabs-deployment-strategist-south-korea-tkufdo) | ElevenLabs | APAC | Remote | Not listed | 2026-12-21 |
 
 
 ## Top Listed Salaries in AI
