@@ -8,7 +8,7 @@ Live jobs in AI pulled straight from **verified employer ATS boards** (Ashby, Gr
 - **RSS feeds:** [All Jobs](https://aihasjobs.com/rss/all.xml) · [Applied AI](https://aihasjobs.com/rss/applied-ai.xml) · [Business & Governance](https://aihasjobs.com/rss/business-ai.xml) · [AI Infrastructure](https://aihasjobs.com/rss/ai-infrastructure.xml)
 - **Remote MCP server (Claude / Cursor / ChatGPT):** `https://aihasjobs.com/mcp`
 
-_Last auto-updated: 2026-12-24 19:33 UTC_
+_Last auto-updated: 2026-12-25 19:21 UTC_
 
 ---
 
@@ -16,12 +16,12 @@ _Last auto-updated: 2026-12-24 19:33 UTC_
 
 | Metric | Live Count |
 | :--- | :--- |
-| Live jobs in AI | **3,792** |
-| New in last 7 days | **378** |
-| Verified salary listed | **2,261 (60%)** |
-| Verified remote | **451 (12%)** |
-| Hybrid / On-site | **36% hybrid / 16% on-site** |
-| Open 30+ days | **2,136 (56%)** |
+| Live jobs in AI | **3,783** |
+| New in last 7 days | **278** |
+| Verified salary listed | **2,255 (60%)** |
+| Verified remote | **449 (12%)** |
+| Hybrid / On-site | **36% hybrid / 17% on-site** |
+| Open 30+ days | **2,181 (58%)** |
 
 ---
 
@@ -30,16 +30,16 @@ _Last auto-updated: 2026-12-24 19:33 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Senior Software Engineer, Database Reliability](https://aihasjobs.com/jobs/langchain-senior-software-engineer-database-reliabilit-cbr8gv) | LangChain | Europe · New York, NY | Remote | $185k – $250k/yr | 2026-12-24 |
-| [Sr. Forward Deployed Engineer](https://aihasjobs.com/jobs/databricks-sr-forward-deployed-engineer-t4679w) | Databricks | Seoul, KR | Unknown | Not listed | 2026-12-24 |
-| [Solutions Engineer](https://aihasjobs.com/jobs/alphasense-solutions-engineer-1k6bhc) | AlphaSense | APAC · Singapore, SG | Unknown | Not listed | 2026-12-24 |
-| [Renewals Operations Manager](https://aihasjobs.com/jobs/intercom-renewals-operations-manager-1s231w) | Intercom | San Francisco, CA | Unknown | $162k – $207k/yr | 2026-12-24 |
-| [Senior Group Product Manager](https://aihasjobs.com/jobs/harvey-senior-group-product-manager-ippayl) | Harvey | San Francisco, CA | Hybrid | $240k – $325k/yr | 2026-12-23 |
-| [Strategic account executive (West)](https://aihasjobs.com/jobs/writer-strategic-account-executive-west-47vk4z) | Writer | San Francisco, CA + 3 more | Hybrid | $170k – $350k/yr | 2026-12-23 |
-| [Enterprise account executive (West)](https://aihasjobs.com/jobs/writer-enterprise-account-executive-west-9gu3tg) | Writer | San Francisco, CA + 3 more | Hybrid | $140k – $300k/yr | 2026-12-23 |
-| [Emulation Engineer](https://aihasjobs.com/jobs/matx-emulation-engineer-rykd7e) | MatX | Mountain View, CA | Hybrid | $160k – $275k/yr | 2026-12-23 |
-| [Contracts Manager](https://aihasjobs.com/jobs/harvey-contracts-manager-exp6yt) | Harvey | Chicago | Hybrid | $120k – $180k/yr | 2026-12-23 |
-| [Contracts Manager](https://aihasjobs.com/jobs/harvey-contracts-manager-d8ubd0) | Harvey | Dallas, TX | Hybrid | $120k – $180k/yr | 2026-12-23 |
+| [Senior Software Engineer, North Foundation](https://aihasjobs.com/jobs/cohere-senior-software-engineer-north-foundation-mpp2ep) | Cohere | Berlin, DE + 3 more | Hybrid | Not listed | 2026-12-24 |
+| [Senior Operations Manager (Fixed Term)](https://aihasjobs.com/jobs/wayve-senior-operations-manager-fixed-term-e59emx) | Wayve | Northeast | On-site | $125k – $155k/yr | 2026-12-24 |
+| [Solutions Architect, Partnerships - Cyber Partners](https://aihasjobs.com/jobs/factory-solutions-architect-partnerships-cyber-partn-svfkk7) | Factory | San Francisco, CA · New York, NY | On-site | Not listed | 2026-12-24 |
+| [Head of Small Business Sales](https://aihasjobs.com/jobs/lovable-head-of-small-business-sales-ylhmmh) | Lovable | New York City, NY + 2 more | On-site | $340k – $495k/yr | 2026-12-24 |
+| [Staff Product Designer, Web Foundations](https://aihasjobs.com/jobs/intercom-staff-product-designer-web-foundations-6tpqel) | Intercom | Berlin, DE + 3 more | Unknown | Not listed | 2026-12-24 |
+| [Staff Forward Deployed Product Manager](https://aihasjobs.com/jobs/intercom-staff-forward-deployed-product-manager-69tau9) | Intercom | Sydney, AU · Sydney, GB | Unknown | Not listed | 2026-12-24 |
+| [Staff Forward Deployed Product Manager](https://aihasjobs.com/jobs/intercom-staff-forward-deployed-product-manager-gnb8of) | Intercom | São Paulo, LATAM · SOAM Home Office | Unknown | Not listed | 2026-12-24 |
+| [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://aihasjobs.com/jobs/databricks-solutions-architect-pre-sales-manufacturing-9senpk) | Databricks | Tokyo, JP | Unknown | Not listed | 2026-12-24 |
+| [Cloud Infrastructure Capacity Manager (Agentic Search)](https://aihasjobs.com/jobs/nebius-cloud-infrastructure-capacity-manager-agenti-expye9) | Nebius | Amsterdam, NL | Unknown | Not listed | 2026-12-24 |
+| [Senior Detection & Response Engineer](https://aihasjobs.com/jobs/gong-senior-detection-response-engineer-lgqz1s) | Gong | Tel Aviv, IL · Tel Aviv District, MEA | Hybrid | Not listed | 2026-12-24 |
 
 
 ## Fresh Business, Product & Governance AI Roles
@@ -47,6 +47,8 @@ _Last auto-updated: 2026-12-24 19:33 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Talent Attraction & Experience Lead (Contract)](https://aihasjobs.com/jobs/cohere-talent-attraction-experience-lead-contract-dgezxg) | Cohere | Canada | Remote | CA$215k – CA$250k/yr | 2026-12-24 |
+| [Strategic Core Account Executive - Retail](https://aihasjobs.com/jobs/databricks-strategic-core-account-executive-retail-4vbkcv) | Databricks | North Rhine-Westphalia, DE · Munich, DE | Unknown | Not listed | 2026-12-24 |
 | [Manager, Delivery Solutions Architects](https://aihasjobs.com/jobs/databricks-manager-delivery-solutions-architects-3ec53a) | Databricks | Tokyo, JP | Hybrid | Not listed | 2026-12-24 |
 | [Global Head of AI Transformation Academy](https://aihasjobs.com/jobs/openai-global-head-of-ai-transformation-academy-47nokn) | OpenAI | San Francisco, CA | Hybrid | $347k – $405k/yr | 2026-12-24 |
 | [Transformation lead manager](https://aihasjobs.com/jobs/writer-transformation-lead-manager-03rs8v) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $200k – $315k/yr | 2026-12-23 |
@@ -55,8 +57,6 @@ _Last auto-updated: 2026-12-24 19:33 UTC_
 | [Solutions Architect Greenfield Enterprise France](https://aihasjobs.com/jobs/databricks-solutions-architect-greenfield-enterprise-fr-sfzgk3) | Databricks | Paris, FR | Unknown | Not listed | 2026-12-23 |
 | [Head of Sourcing Enablement & Delivery](https://aihasjobs.com/jobs/openai-head-of-sourcing-enablement-delivery-poezls) | OpenAI | San Francisco, CA | Hybrid | $266k – $385k/yr | 2026-12-23 |
 | [Account Executive, Enterprise](https://aihasjobs.com/jobs/intercom-account-executive-enterprise-t46fxs) | Intercom | Paris, FR · London, GB | Unknown | Not listed | 2026-12-23 |
-| [GTM Engineer, Marketing Systems](https://aihasjobs.com/jobs/notion-gtm-engineer-marketing-systems-ju09je) | Notion | San Francisco, CA · New York, NY | Hybrid | $183k – $225k/yr | 2026-12-23 |
-| [Solutions Engineering Director APAC](https://aihasjobs.com/jobs/onetrust-solutions-engineering-director-apac-98abls) | OneTrust | Melbourne, AU | Hybrid | Not listed | 2026-12-23 |
 
 
 ## Fresh AI Data Centers & Infrastructure Roles
@@ -81,6 +81,7 @@ _Last auto-updated: 2026-12-24 19:33 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Talent Attraction & Experience Lead (Contract)](https://aihasjobs.com/jobs/cohere-talent-attraction-experience-lead-contract-dgezxg) | Cohere | Canada | Remote | CA$215k – CA$250k/yr | 2026-12-24 |
 | [Senior Software Engineer, Database Reliability](https://aihasjobs.com/jobs/langchain-senior-software-engineer-database-reliabilit-cbr8gv) | LangChain | Europe · New York, NY | Remote | $185k – $250k/yr | 2026-12-24 |
 | [Research Staff, Voice AI Foundations](https://aihasjobs.com/jobs/deepgram-research-staff-voice-ai-foundations-c3nokz) | Deepgram | United States + 2 more | Remote | $149k – $338k/yr | 2026-12-23 |
 | [Sr Data Scientist](https://aihasjobs.com/jobs/dataiku-sr-data-scientist-tsyrxs) | Dataiku | United States | Remote | $160k – $200k/yr | 2026-12-23 |
@@ -90,7 +91,6 @@ _Last auto-updated: 2026-12-24 19:33 UTC_
 | [Systems Architect - Land](https://aihasjobs.com/jobs/helsing-systems-architect-land-4vnk0r-2) | Helsing | Munich, DE · München, DE | Remote | Not listed | 2026-12-23 |
 | [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-e1tmuh) | Brex | Seattle, WA · New York, NY | Remote | Not listed | 2026-12-22 |
 | [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-50ybxw) | Brex | San Francisco, CA · New York, NY | Remote | Not listed | 2026-12-22 |
-| [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-r2sl7y) | Brex | New York, NY | Remote | Not listed | 2026-12-22 |
 
 
 ## Top Listed Salaries in AI
