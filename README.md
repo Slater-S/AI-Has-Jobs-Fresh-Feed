@@ -8,7 +8,7 @@ Live jobs in AI pulled straight from **verified employer ATS boards** (Ashby, Gr
 - **RSS feeds:** [All Jobs](https://aihasjobs.com/rss/all.xml) · [Applied AI](https://aihasjobs.com/rss/applied-ai.xml) · [Business & Governance](https://aihasjobs.com/rss/business-ai.xml) · [AI Infrastructure](https://aihasjobs.com/rss/ai-infrastructure.xml)
 - **Remote MCP server (Claude / Cursor / ChatGPT):** `https://aihasjobs.com/mcp`
 
-_Last auto-updated: 2026-12-25 19:21 UTC_
+_Last auto-updated: 2026-12-26 18:09 UTC_
 
 ---
 
@@ -16,12 +16,12 @@ _Last auto-updated: 2026-12-25 19:21 UTC_
 
 | Metric | Live Count |
 | :--- | :--- |
-| Live jobs in AI | **3,783** |
-| New in last 7 days | **278** |
-| Verified salary listed | **2,255 (60%)** |
-| Verified remote | **449 (12%)** |
+| Live jobs in AI | **3,779** |
+| New in last 7 days | **240** |
+| Verified salary listed | **2,253 (60%)** |
+| Verified remote | **447 (12%)** |
 | Hybrid / On-site | **36% hybrid / 17% on-site** |
-| Open 30+ days | **2,181 (58%)** |
+| Open 30+ days | **2,201 (58%)** |
 
 ---
 
@@ -30,7 +30,7 @@ _Last auto-updated: 2026-12-25 19:21 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Senior Software Engineer, North Foundation](https://aihasjobs.com/jobs/cohere-senior-software-engineer-north-foundation-mpp2ep) | Cohere | Berlin, DE + 3 more | Hybrid | Not listed | 2026-12-24 |
+| [Senior Software Engineer, North Foundation](https://aihasjobs.com/jobs/cohere-senior-software-engineer-north-foundation-mpp2ep) | Cohere | Berlin, DE · Europe | Hybrid | Not listed | 2026-12-24 |
 | [Senior Operations Manager (Fixed Term)](https://aihasjobs.com/jobs/wayve-senior-operations-manager-fixed-term-e59emx) | Wayve | Northeast | On-site | $125k – $155k/yr | 2026-12-24 |
 | [Solutions Architect, Partnerships - Cyber Partners](https://aihasjobs.com/jobs/factory-solutions-architect-partnerships-cyber-partn-svfkk7) | Factory | San Francisco, CA · New York, NY | On-site | Not listed | 2026-12-24 |
 | [Head of Small Business Sales](https://aihasjobs.com/jobs/lovable-head-of-small-business-sales-ylhmmh) | Lovable | New York City, NY + 2 more | On-site | $340k – $495k/yr | 2026-12-24 |
