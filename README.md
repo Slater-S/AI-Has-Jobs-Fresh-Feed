@@ -8,7 +8,7 @@ Live jobs in AI pulled straight from **verified employer ATS boards** (Ashby, Gr
 - **RSS feeds:** [All Jobs](https://aihasjobs.com/rss/all.xml) · [Applied AI](https://aihasjobs.com/rss/applied-ai.xml) · [Business & Governance](https://aihasjobs.com/rss/business-ai.xml) · [AI Infrastructure](https://aihasjobs.com/rss/ai-infrastructure.xml)
 - **Remote MCP server (Claude / Cursor / ChatGPT):** `https://aihasjobs.com/mcp`
 
-_Last auto-updated: 2026-12-26 18:09 UTC_
+_Last auto-updated: 2026-12-27 18:29 UTC_
 
 ---
 
@@ -16,12 +16,12 @@ _Last auto-updated: 2026-12-26 18:09 UTC_
 
 | Metric | Live Count |
 | :--- | :--- |
-| Live jobs in AI | **3,779** |
-| New in last 7 days | **240** |
-| Verified salary listed | **2,253 (60%)** |
+| Live jobs in AI | **3,766** |
+| New in last 7 days | **242** |
+| Verified salary listed | **2,246 (60%)** |
 | Verified remote | **447 (12%)** |
 | Hybrid / On-site | **36% hybrid / 17% on-site** |
-| Open 30+ days | **2,201 (58%)** |
+| Open 30+ days | **2,202 (58%)** |
 
 ---
 
@@ -47,16 +47,16 @@ _Last auto-updated: 2026-12-26 18:09 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Strategic Projects Lead, Superintelligence](https://aihasjobs.com/jobs/scale-ai-strategic-projects-lead-superintelligence-5ka3lg) | Scale AI | San Francisco, CA · New York, NY | Unknown | $152k – $190k/yr | 2026-12-27 |
+| [Strategic Projects Lead, Scientific Superintelligence](https://aihasjobs.com/jobs/scale-ai-strategic-projects-lead-scientific-superinte-65tym9) | Scale AI | San Francisco, CA · New York, NY | Unknown | $152k – $190k/yr | 2026-12-27 |
+| [Strategic Projects Lead, Legal Superintelligence](https://aihasjobs.com/jobs/scale-ai-strategic-projects-lead-legal-superintellige-ql96mh) | Scale AI | San Francisco, CA · New York, NY | Unknown | $152k – $190k/yr | 2026-12-27 |
+| [Legal Program Manager, AI Model Development](https://aihasjobs.com/jobs/anthropic-legal-program-manager-ai-model-development-uddi2h) | Anthropic | San Francisco, CA · New York City, NY | Hybrid | $180k – $225k/yr | 2026-12-26 |
 | [Talent Attraction & Experience Lead (Contract)](https://aihasjobs.com/jobs/cohere-talent-attraction-experience-lead-contract-dgezxg) | Cohere | Canada | Remote | CA$215k – CA$250k/yr | 2026-12-24 |
 | [Strategic Core Account Executive - Retail](https://aihasjobs.com/jobs/databricks-strategic-core-account-executive-retail-4vbkcv) | Databricks | North Rhine-Westphalia, DE · Munich, DE | Unknown | Not listed | 2026-12-24 |
 | [Manager, Delivery Solutions Architects](https://aihasjobs.com/jobs/databricks-manager-delivery-solutions-architects-3ec53a) | Databricks | Tokyo, JP | Hybrid | Not listed | 2026-12-24 |
 | [Global Head of AI Transformation Academy](https://aihasjobs.com/jobs/openai-global-head-of-ai-transformation-academy-47nokn) | OpenAI | San Francisco, CA | Hybrid | $347k – $405k/yr | 2026-12-24 |
 | [Transformation lead manager](https://aihasjobs.com/jobs/writer-transformation-lead-manager-03rs8v) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $200k – $315k/yr | 2026-12-23 |
 | [Senior solutions architect (West)](https://aihasjobs.com/jobs/writer-senior-solutions-architect-west-byk9n2) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $155.2k – $253k/yr | 2026-12-23 |
-| [Senior AI transformation lead (West)](https://aihasjobs.com/jobs/writer-senior-ai-transformation-lead-west-3i0pbi) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $147.2k – $259.6k/yr | 2026-12-23 |
-| [Solutions Architect Greenfield Enterprise France](https://aihasjobs.com/jobs/databricks-solutions-architect-greenfield-enterprise-fr-sfzgk3) | Databricks | Paris, FR | Unknown | Not listed | 2026-12-23 |
-| [Head of Sourcing Enablement & Delivery](https://aihasjobs.com/jobs/openai-head-of-sourcing-enablement-delivery-poezls) | OpenAI | San Francisco, CA | Hybrid | $266k – $385k/yr | 2026-12-23 |
-| [Account Executive, Enterprise](https://aihasjobs.com/jobs/intercom-account-executive-enterprise-t46fxs) | Intercom | Paris, FR · London, GB | Unknown | Not listed | 2026-12-23 |
 
 
 ## Fresh AI Data Centers & Infrastructure Roles
@@ -64,6 +64,7 @@ _Last auto-updated: 2026-12-26 18:09 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Compute & Infrastructure Counsel, Hardware](https://aihasjobs.com/jobs/anthropic-compute-infrastructure-counsel-hardware-yldy61) | Anthropic | San Francisco, CA + 2 more | Hybrid | $265k – $335k/yr | 2026-12-26 |
 | [Design Manager, Development Engineering](https://aihasjobs.com/jobs/fluidstack-design-manager-development-engineering-psav58) | Fluidstack | Austin, TX + 4 more | On-site | $169k – $263k/yr | 2026-12-24 |
 | [Warehouse Logistics Specialist](https://aihasjobs.com/jobs/nebius-warehouse-logistics-specialist-4rnos7) | Nebius | New Jersey | Unknown | Not listed | 2026-12-24 |
 | [Fixed Assets](https://aihasjobs.com/jobs/etched-fixed-assets-8f344f) | Etched | San Jose | On-site | $200k – $300k/yr | 2026-12-23 |
@@ -73,7 +74,6 @@ _Last auto-updated: 2026-12-26 18:09 UTC_
 | [Senior Manager, Strategic Finance – Managed AI](https://aihasjobs.com/jobs/crusoe-senior-manager-strategic-finance-managed-ai-c7r4gr) | Crusoe | Bellevue, WA | On-site | $195k – $235k/yr | 2026-12-23 |
 | [Software Development Engineer](https://aihasjobs.com/jobs/lambda-software-development-engineer-et9m61) | Lambda | Bellevue Office | Hybrid | $179k – $239k/yr | 2026-12-23 |
 | [Technical Program Manager, Warehousing & Logistics](https://aihasjobs.com/jobs/fluidstack-technical-program-manager-warehousing-logist-gjfccj) | Fluidstack | United States | Remote | $160k – $180k/yr | 2026-12-23 |
-| [Sr. Telecommunications Engineer, Data Centers](https://aihasjobs.com/jobs/spacex-sr-telecommunications-engineer-data-centers-21x2yp) | SpaceX | Starbase, TX · Brownsville, TX | Unknown | Not listed | 2026-12-23 |
 
 
 ## Fresh Remote Jobs in AI
