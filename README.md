@@ -8,7 +8,7 @@ Live jobs in AI pulled straight from **verified employer ATS boards** (Ashby, Gr
 - **RSS feeds:** [All Jobs](https://aihasjobs.com/rss/all.xml) · [Applied AI](https://aihasjobs.com/rss/applied-ai.xml) · [Business & Governance](https://aihasjobs.com/rss/business-ai.xml) · [AI Infrastructure](https://aihasjobs.com/rss/ai-infrastructure.xml)
 - **Remote MCP server (Claude / Cursor / ChatGPT):** `https://aihasjobs.com/mcp`
 
-_Last auto-updated: 2026-12-27 18:29 UTC_
+_Last auto-updated: 2026-12-28 23:24 UTC_
 
 ---
 
@@ -16,12 +16,12 @@ _Last auto-updated: 2026-12-27 18:29 UTC_
 
 | Metric | Live Count |
 | :--- | :--- |
-| Live jobs in AI | **3,766** |
-| New in last 7 days | **242** |
-| Verified salary listed | **2,246 (60%)** |
-| Verified remote | **447 (12%)** |
+| Live jobs in AI | **3,718** |
+| New in last 7 days | **180** |
+| Verified salary listed | **2,212 (59%)** |
+| Verified remote | **441 (12%)** |
 | Hybrid / On-site | **36% hybrid / 17% on-site** |
-| Open 30+ days | **2,202 (58%)** |
+| Open 30+ days | **2,155 (58%)** |
 
 ---
 
@@ -30,6 +30,7 @@ _Last auto-updated: 2026-12-27 18:29 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Senior Software Engineer,  Database Query Performance (SmithDB)](https://aihasjobs.com/jobs/langchain-senior-software-engineer-database-query-perf-07ngs3) | LangChain | Europe | Remote | Not listed | 2026-12-27 |
 | [Senior Software Engineer, North Foundation](https://aihasjobs.com/jobs/cohere-senior-software-engineer-north-foundation-mpp2ep) | Cohere | Berlin, DE · Europe | Hybrid | Not listed | 2026-12-24 |
 | [Senior Operations Manager (Fixed Term)](https://aihasjobs.com/jobs/wayve-senior-operations-manager-fixed-term-e59emx) | Wayve | Northeast | On-site | $125k – $155k/yr | 2026-12-24 |
 | [Solutions Architect, Partnerships - Cyber Partners](https://aihasjobs.com/jobs/factory-solutions-architect-partnerships-cyber-partn-svfkk7) | Factory | San Francisco, CA · New York, NY | On-site | Not listed | 2026-12-24 |
@@ -39,7 +40,6 @@ _Last auto-updated: 2026-12-27 18:29 UTC_
 | [Staff Forward Deployed Product Manager](https://aihasjobs.com/jobs/intercom-staff-forward-deployed-product-manager-gnb8of) | Intercom | São Paulo, LATAM · SOAM Home Office | Unknown | Not listed | 2026-12-24 |
 | [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://aihasjobs.com/jobs/databricks-solutions-architect-pre-sales-manufacturing-9senpk) | Databricks | Tokyo, JP | Unknown | Not listed | 2026-12-24 |
 | [Cloud Infrastructure Capacity Manager (Agentic Search)](https://aihasjobs.com/jobs/nebius-cloud-infrastructure-capacity-manager-agenti-expye9) | Nebius | Amsterdam, NL | Unknown | Not listed | 2026-12-24 |
-| [Senior Detection & Response Engineer](https://aihasjobs.com/jobs/gong-senior-detection-response-engineer-lgqz1s) | Gong | Tel Aviv, IL · Tel Aviv District, MEA | Hybrid | Not listed | 2026-12-24 |
 
 
 ## Fresh Business, Product & Governance AI Roles
@@ -47,6 +47,8 @@ _Last auto-updated: 2026-12-27 18:29 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Account Executive, Enterprise](https://aihasjobs.com/jobs/intercom-account-executive-enterprise-2l9a21) | Intercom | Chicago, IL · San Francisco, CA | Unknown | $315k – $377k/yr | 2026-12-28 |
+| [Senior Forward Deployed Data Scientist](https://aihasjobs.com/jobs/intercom-senior-forward-deployed-data-scientist-r6opr6) | Intercom | Sydney, AU · Sydney, GB | Unknown | Not listed | 2026-12-27 |
 | [Strategic Projects Lead, Superintelligence](https://aihasjobs.com/jobs/scale-ai-strategic-projects-lead-superintelligence-5ka3lg) | Scale AI | San Francisco, CA · New York, NY | Unknown | $152k – $190k/yr | 2026-12-27 |
 | [Strategic Projects Lead, Scientific Superintelligence](https://aihasjobs.com/jobs/scale-ai-strategic-projects-lead-scientific-superinte-65tym9) | Scale AI | San Francisco, CA · New York, NY | Unknown | $152k – $190k/yr | 2026-12-27 |
 | [Strategic Projects Lead, Legal Superintelligence](https://aihasjobs.com/jobs/scale-ai-strategic-projects-lead-legal-superintellige-ql96mh) | Scale AI | San Francisco, CA · New York, NY | Unknown | $152k – $190k/yr | 2026-12-27 |
@@ -55,8 +57,6 @@ _Last auto-updated: 2026-12-27 18:29 UTC_
 | [Strategic Core Account Executive - Retail](https://aihasjobs.com/jobs/databricks-strategic-core-account-executive-retail-4vbkcv) | Databricks | North Rhine-Westphalia, DE · Munich, DE | Unknown | Not listed | 2026-12-24 |
 | [Manager, Delivery Solutions Architects](https://aihasjobs.com/jobs/databricks-manager-delivery-solutions-architects-3ec53a) | Databricks | Tokyo, JP | Hybrid | Not listed | 2026-12-24 |
 | [Global Head of AI Transformation Academy](https://aihasjobs.com/jobs/openai-global-head-of-ai-transformation-academy-47nokn) | OpenAI | San Francisco, CA | Hybrid | $347k – $405k/yr | 2026-12-24 |
-| [Transformation lead manager](https://aihasjobs.com/jobs/writer-transformation-lead-manager-03rs8v) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $200k – $315k/yr | 2026-12-23 |
-| [Senior solutions architect (West)](https://aihasjobs.com/jobs/writer-senior-solutions-architect-west-byk9n2) | Writer | San Francisco, CA · Seattle, WA | Hybrid | $155.2k – $253k/yr | 2026-12-23 |
 
 
 ## Fresh AI Data Centers & Infrastructure Roles
@@ -81,6 +81,7 @@ _Last auto-updated: 2026-12-27 18:29 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Senior Software Engineer,  Database Query Performance (SmithDB)](https://aihasjobs.com/jobs/langchain-senior-software-engineer-database-query-perf-07ngs3) | LangChain | Europe | Remote | Not listed | 2026-12-27 |
 | [Talent Attraction & Experience Lead (Contract)](https://aihasjobs.com/jobs/cohere-talent-attraction-experience-lead-contract-dgezxg) | Cohere | Canada | Remote | CA$215k – CA$250k/yr | 2026-12-24 |
 | [Senior Software Engineer, Database Reliability](https://aihasjobs.com/jobs/langchain-senior-software-engineer-database-reliabilit-cbr8gv) | LangChain | Europe · New York, NY | Remote | $185k – $250k/yr | 2026-12-24 |
 | [Research Staff, Voice AI Foundations](https://aihasjobs.com/jobs/deepgram-research-staff-voice-ai-foundations-c3nokz) | Deepgram | United States + 2 more | Remote | $149k – $338k/yr | 2026-12-23 |
@@ -90,7 +91,6 @@ _Last auto-updated: 2026-12-27 18:29 UTC_
 | [Data Operations Engineer](https://aihasjobs.com/jobs/harvey-data-operations-engineer-r2w17q) | Harvey | Global | Remote | $148k – $203k/yr | 2026-12-23 |
 | [Systems Architect - Land](https://aihasjobs.com/jobs/helsing-systems-architect-land-4vnk0r-2) | Helsing | Munich, DE · München, DE | Remote | Not listed | 2026-12-23 |
 | [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-e1tmuh) | Brex | Seattle, WA · New York, NY | Remote | Not listed | 2026-12-22 |
-| [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-50ybxw) | Brex | San Francisco, CA · New York, NY | Remote | Not listed | 2026-12-22 |
 
 
 ## Top Listed Salaries in AI
