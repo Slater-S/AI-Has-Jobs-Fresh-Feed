@@ -8,7 +8,7 @@ Live jobs in AI pulled straight from **verified employer ATS boards** (Ashby, Gr
 - **RSS feeds:** [All Jobs](https://aihasjobs.com/rss/all.xml) · [Applied AI](https://aihasjobs.com/rss/applied-ai.xml) · [Business & Governance](https://aihasjobs.com/rss/business-ai.xml) · [AI Infrastructure](https://aihasjobs.com/rss/ai-infrastructure.xml)
 - **Remote MCP server (Claude / Cursor / ChatGPT):** `https://aihasjobs.com/mcp`
 
-_Last auto-updated: 2026-12-31 20:34 UTC_
+_Last auto-updated: 2027-01-01 20:53 UTC_
 
 ---
 
@@ -16,12 +16,12 @@ _Last auto-updated: 2026-12-31 20:34 UTC_
 
 | Metric | Live Count |
 | :--- | :--- |
-| Live jobs in AI | **3,621** |
-| New in last 7 days | **76** |
-| Verified salary listed | **2,151 (59%)** |
-| Verified remote | **429 (12%)** |
-| Hybrid / On-site | **36% hybrid / 17% on-site** |
-| Open 30+ days | **2,178 (60%)** |
+| Live jobs in AI | **3,604** |
+| New in last 7 days | **86** |
+| Verified salary listed | **2,128 (59%)** |
+| Verified remote | **423 (12%)** |
+| Hybrid / On-site | **36% hybrid / 16% on-site** |
+| Open 30+ days | **2,229 (62%)** |
 
 ---
 
@@ -30,6 +30,7 @@ _Last auto-updated: 2026-12-31 20:34 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Regional Sales Director, Enterprise Expansion](https://aihasjobs.com/jobs/perplexity-regional-sales-director-enterprise-expansion-niopny) | Perplexity | New York City, NY | Hybrid | $400k – $450k/yr | 2026-12-31 |
 | [Senior Staff Software Engineer, Machine Learning, Post Training](https://aihasjobs.com/jobs/waymo-senior-staff-software-engineer-machine-learn-baglzq) | Waymo | Mountain View, CA | Hybrid | $298k – $368k/yr | 2026-12-30 |
 | [Senior Product Designer](https://aihasjobs.com/jobs/coreweave-senior-product-designer-1s2fpk) | CoreWeave | Bellevue, WA | Unknown | $182k – $242k/yr | 2026-12-30 |
 | [Legal Response Lead](https://aihasjobs.com/jobs/suno-legal-response-lead-elxuip) | Suno | San Francisco, CA | On-site | $152k – $190k/yr | 2026-12-30 |
@@ -39,7 +40,6 @@ _Last auto-updated: 2026-12-31 20:34 UTC_
 | [Principal Forward Deployed Engineer](https://aihasjobs.com/jobs/intercom-principal-forward-deployed-engineer-w7vcs7) | Intercom | Sydney, AU · Sydney, GB | Unknown | Not listed | 2026-12-29 |
 | [Principal Forward Deployed Engineer](https://aihasjobs.com/jobs/intercom-principal-forward-deployed-engineer-d4iblk) | Intercom | San Francisco, CA | Unknown | $322k – $357.8k/yr | 2026-12-29 |
 | [Principal Forward Deployed Engineer](https://aihasjobs.com/jobs/intercom-principal-forward-deployed-engineer-r20hzi) | Intercom | São Paulo, LATAM · SOAM Home Office | Unknown | Not listed | 2026-12-29 |
-| [Procurement Coordinator](https://aihasjobs.com/jobs/coreweave-procurement-coordinator-knvgcb) | CoreWeave | Livingston, NJ + 5 more | Unknown | $91k – $121k/yr | 2026-12-29 |
 
 
 ## Fresh Business, Product & Governance AI Roles
@@ -47,16 +47,16 @@ _Last auto-updated: 2026-12-31 20:34 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Revenue Operations Manager](https://aihasjobs.com/jobs/coreweave-revenue-operations-manager-y9xm2h) | CoreWeave | San Francisco, CA | Unknown | $127k – $168k/yr | 2026-12-31 |
+| [Infrastructure Solution Architect, Montreal](https://aihasjobs.com/jobs/mistral-ai-infrastructure-solution-architect-montreal-6xt62t) | Mistral AI | Montreal, QC | Unknown | Not listed | 2026-12-31 |
+| [Infrastructure Solution Architect, Amsterdam](https://aihasjobs.com/jobs/mistral-ai-infrastructure-solution-architect-amsterdam-grjoo3) | Mistral AI | Amsterdam, NL | Unknown | Not listed | 2026-12-31 |
+| [Infrastructure Solution Architect, Singapore](https://aihasjobs.com/jobs/mistral-ai-infrastructure-solution-architect-singapore-apdm2d) | Mistral AI | Singapore, SG | Unknown | Not listed | 2026-12-31 |
 | [SMB Account Executive](https://aihasjobs.com/jobs/harvey-smb-account-executive-jy81v6) | Harvey | Boston, MA | Hybrid | $180k/yr | 2026-12-30 |
 | [Account Executive, Mid Market (Spanish Speaking)](https://aihasjobs.com/jobs/harvey-account-executive-mid-market-spanish-speakin-o3bws3) | Harvey | London, GB | Hybrid | Not listed | 2026-12-30 |
 | [Solutions Architect](https://aihasjobs.com/jobs/databricks-solutions-architect-1cunhw) | Databricks | Mumbai, IN | Unknown | Not listed | 2026-12-30 |
 | [Anti-Abuse Automation Engineer, Trust & Safety](https://aihasjobs.com/jobs/vercel-anti-abuse-automation-engineer-trust-safety-0jv08j) | Vercel | Hybrid - San Francisco + 2 more | Hybrid | Not listed | 2026-12-29 |
 | [Senior AI Deployment Consultant](https://aihasjobs.com/jobs/intercom-senior-ai-deployment-consultant-g7r0sz) | Intercom | São Paulo, LATAM · SOAM Home Office | Unknown | Not listed | 2026-12-29 |
 | [Senior Forward Deployed Data Scientist](https://aihasjobs.com/jobs/intercom-senior-forward-deployed-data-scientist-ryclja) | Intercom | São Paulo, LATAM · SOAM Home Office | Unknown | Not listed | 2026-12-29 |
-| [AI Deployment Lead, Investment Banking](https://aihasjobs.com/jobs/alphasense-ai-deployment-lead-investment-banking-pc2b18) | AlphaSense | New York, NY · United States | Unknown | $145k – $200k/yr | 2026-12-29 |
-| [Senior AI Deployment Consultant](https://aihasjobs.com/jobs/intercom-senior-ai-deployment-consultant-d4qfpk) | Intercom | Sydney, AU · Sydney, GB | Unknown | Not listed | 2026-12-29 |
-| [Commercial Account Executive](https://aihasjobs.com/jobs/glean-commercial-account-executive-kj3kc3) | Glean | Amsterdam, NL | Unknown | Not listed | 2026-12-29 |
-| [SMB Account Executive (New York)](https://aihasjobs.com/jobs/harvey-smb-account-executive-3ikpjm) | Harvey | New York, NY | Hybrid | $180k/yr | 2026-12-28 |
 
 
 ## Fresh AI Data Centers & Infrastructure Roles
@@ -64,16 +64,16 @@ _Last auto-updated: 2026-12-31 20:34 UTC_
 
 | Role | Company | Location | Mode | Salary | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Cyber Assurance Analyst - GRC \| Third Party Risk Management (TPRM)](https://aihasjobs.com/jobs/spacex-cyber-assurance-analyst-grc-third-party-risk-8rb8gn) | SpaceX | Palo Alto, CA + 5 more | Unknown | Not listed | 2026-12-31 |
-| [Hardware Reliability Engineer (Starmind)](https://aihasjobs.com/jobs/spacex-hardware-reliability-engineer-starmind-byc9r2) | SpaceX | Bastrop, TX | Hybrid | Not listed | 2026-12-30 |
+| [Storage Reliability Engineer](https://aihasjobs.com/jobs/spacex-storage-reliability-engineer-mt5a2d) | SpaceX | Memphis, TN | Unknown | Not listed | 2026-12-31 |
+| [Sr. Storage Reliability Engineer](https://aihasjobs.com/jobs/spacex-sr-storage-reliability-engineer-98yn9w) | SpaceX | Memphis, TN | Unknown | Not listed | 2026-12-31 |
+| [OT Network Engineer](https://aihasjobs.com/jobs/spacex-ot-network-engineer-j241z6) | SpaceX | Bastrop, TX · College Station, TX | Unknown | Not listed | 2026-12-31 |
+| [Site Superintendent (Sparks, NV)](https://aihasjobs.com/jobs/tract-site-superintendent-sparks-nv-kzf88j) | Tract | Sparks, NV | Unknown | $160k – $170k/yr | 2026-12-30 |
+| [Site Superintendent (Sparks, NV)](https://aihasjobs.com/jobs/tract-site-superintendent-sparks-nv-cb3w4z) | Tract | Sparks, NV | Unknown | $160k – $170k/yr | 2026-12-30 |
 | [AutoCAD Draftsman](https://aihasjobs.com/jobs/nebius-autocad-draftsman-65dq2x) | Nebius | United States | Unknown | $147k – $170k/yr | 2026-12-30 |
 | [Structured Cabling Design Engineer](https://aihasjobs.com/jobs/nebius-structured-cabling-design-engineer-4jf4s3) | Nebius | United States | Unknown | $147k – $170k/yr | 2026-12-30 |
 | [Physical Design AMS Engineer (Intern)](https://aihasjobs.com/jobs/astera-labs-physical-design-ams-engineer-intern-43rwwr) | Astera Labs | Singapore, SG | Unknown | Not listed | 2026-12-30 |
 | [Sr. Construction Manager - Self Development](https://aihasjobs.com/jobs/coreweave-sr-construction-manager-self-development-36wdj2) | CoreWeave | Livingston, NJ · New Jersey | Unknown | $143k – $191k/yr | 2026-12-30 |
 | [Project Engineer - Project Controls, Self Development](https://aihasjobs.com/jobs/coreweave-project-engineer-project-controls-self-devel-ve4t7u) | CoreWeave | Livingston, NJ + 2 more | Unknown | $134k – $179k/yr | 2026-12-30 |
-| [Data Center Technician](https://aihasjobs.com/jobs/spacex-data-center-technician-vik9vi) | SpaceX | Bastrop, TX | Unknown | Not listed | 2026-12-29 |
-| [Regional Director, US South Central, Data Center Operations](https://aihasjobs.com/jobs/coreweave-regional-director-us-south-central-data-cent-sv7wgz) | CoreWeave | Plano, TX | Unknown | $180k – $240k/yr | 2026-12-29 |
-| [Senior Platform Engineer, RISC-V](https://aihasjobs.com/jobs/tenstorrent-senior-platform-engineer-risc-v-kvj88b) | Tenstorrent | Austin, TX + 3 more | Unknown | $100k – $500k/yr | 2026-12-29 |
 
 
 ## Fresh Remote Jobs in AI
@@ -86,11 +86,11 @@ _Last auto-updated: 2026-12-31 20:34 UTC_
 | [Senior Software Engineer,  Database Query Performance (SmithDB)](https://aihasjobs.com/jobs/langchain-senior-software-engineer-database-query-perf-07ngs3) | LangChain | Europe | Remote | Not listed | 2026-12-27 |
 | [Talent Attraction & Experience Lead (Contract)](https://aihasjobs.com/jobs/cohere-talent-attraction-experience-lead-contract-dgezxg) | Cohere | Canada | Remote | CA$215k – CA$250k/yr | 2026-12-24 |
 | [Research Staff, Voice AI Foundations](https://aihasjobs.com/jobs/deepgram-research-staff-voice-ai-foundations-c3nokz) | Deepgram | United States + 2 more | Remote | $149k – $338k/yr | 2026-12-23 |
-| [Sr Data Scientist](https://aihasjobs.com/jobs/dataiku-sr-data-scientist-tsyrxs) | Dataiku | United States | Remote | $160k – $200k/yr | 2026-12-23 |
 | [Technical Program Manager, Warehousing & Logistics](https://aihasjobs.com/jobs/fluidstack-technical-program-manager-warehousing-logist-gjfccj) | Fluidstack | United States | Remote | $160k – $180k/yr | 2026-12-23 |
 | [Regional Security Operations Lead](https://aihasjobs.com/jobs/fluidstack-regional-security-operations-lead-rug5vu) | Fluidstack | United States + 3 more | Remote | $221k – $310k/yr | 2026-12-23 |
 | [Data Operations Engineer](https://aihasjobs.com/jobs/harvey-data-operations-engineer-r2w17q) | Harvey | Global | Remote | $148k – $203k/yr | 2026-12-23 |
 | [Systems Architect - Land](https://aihasjobs.com/jobs/helsing-systems-architect-land-4vnk0r-2) | Helsing | Munich, DE · München, DE | Remote | Not listed | 2026-12-23 |
+| [Privacy Program Manager](https://aihasjobs.com/jobs/brex-privacy-program-manager-e1tmuh) | Brex | Seattle, WA · New York, NY | Remote | Not listed | 2026-12-22 |
 
 
 ## Top Listed Salaries in AI
@@ -105,6 +105,7 @@ _Last auto-updated: 2026-12-31 20:34 UTC_
 | [Research Scientist / Research Engineer - Web Understanding and Structured Retrieval, Search](https://aihasjobs.com/jobs/openai-research-scientist-research-engineer-web-und-qt1yel) | OpenAI | San Francisco, CA | Unknown | $380k – $850k/yr | 2026-10-21 |
 | [Staff+ Research Engineer, RL Data](https://aihasjobs.com/jobs/anthropic-staff-research-engineer-rl-data-8nfk4b) | Anthropic | San Francisco, CA | Hybrid | $500k – $850k/yr | 2026-12-14 |
 | [Research Scientist, Discovery (Engineering & Applied Sciences)](https://aihasjobs.com/jobs/anthropic-research-scientist-discovery-engineering-app-ehti2d) | Anthropic | San Francisco, CA | Hybrid | $500k – $850k/yr | 2026-11-05 |
+| [Research Engineer, Visual Safety](https://aihasjobs.com/jobs/anthropic-research-engineer-visual-safety-p82blo) | Anthropic | New York City, NY + 2 more | Hybrid | $500k – $850k/yr | 2026-12-07 |
 | [Distinguished Software Architect](https://aihasjobs.com/jobs/wayve-distinguished-software-architect-q1pi6p) | Wayve | Sunnyvale, CA · London, GB | Hybrid | $500k – $600k/yr | 2026-10-08 |
 | [Technical Program Manager, AI Delivery (Dammam)](https://aihasjobs.com/jobs/cohere-technical-program-manager-ai-delivery-dammam-szfccr) | Cohere | MEA · Saudi Arabia, MEA | Hybrid | SAR 365k – SAR 600k/yr | 2026-11-02 |
 
